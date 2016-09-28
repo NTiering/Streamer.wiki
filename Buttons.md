@@ -58,7 +58,7 @@ Buttons must be contained within a panel
 
 ## Toggle Buttons
 
-toggle buttons have an on and off state 
+Toggle buttons have an on and off state 
 
  ```html
 <div id="page-simple"></div>
