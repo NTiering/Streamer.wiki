@@ -56,6 +56,27 @@ Buttons must be contained within a panel
 ```
 
 
+## Toggle Buttons
+
+toggle buttons have an on and off state 
+
+ ```html
+<div id="page-simple"></div>
+``` 
+
+ ```javascript
+ var s = window.str.streamer();
+   $("#page-simple").html(s.addPanel('page-top-panel', 
+    [ 
+    s.addToggleButton(   // simple button
+     "page-top-panel-save", // unique name for this button
+     "<span class='glyphicon glyphicon-home' aria-hidden='true'></span>", // Icon
+     "This is a save button"), // tooltip
+  ]
+  ).html);
+```
+
+
 
 
 
